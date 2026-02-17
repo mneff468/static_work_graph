@@ -20,3 +20,9 @@ then:
 ./level_client "Tom Hanks" 3
 ./level_client_seq "Tom Hanks" 3
 
+Sequential time: 72.3208 s
+Parallel time:   72.0113 s
+Speedup:         ~1.00x
+
+It didn't speed up much. I think it is limited by newtork latency since each request has to http to the server.
+
